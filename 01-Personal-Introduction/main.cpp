@@ -15,6 +15,5 @@ int main()
 
     cout << "\nHello, " << name << "!" << endl;
     cout << "Your age is " << age << " years." << endl;
-
     return 0;
 }
